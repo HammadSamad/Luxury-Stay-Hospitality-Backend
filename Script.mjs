@@ -303,3 +303,5 @@ if (enableClustering && cluster.isPrimary) {
         });
 
 }
+
+export default app;
